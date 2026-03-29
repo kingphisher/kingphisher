@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Pressure makes diamond. But bread dough rises with rest.
+The same boilking water that softens a potato, hardens an egg.
